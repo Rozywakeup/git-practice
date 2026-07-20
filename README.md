@@ -1,4 +1,4 @@
-# 🚀 GitHub Practice Repository !
+# 🚀 GitHub Practice Repository
 
 Welcome to my first GitHub repository!
 
